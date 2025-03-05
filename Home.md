@@ -9,3 +9,4 @@ Below are links to the pages for each component and some usage examples.
 - [Relationships](Relationships)
 - [Data Flows](Data-Flows)
 - [Usage](Usage)
+- [LifeCycle/Diagrams](LifeCycle-Diagrams)
